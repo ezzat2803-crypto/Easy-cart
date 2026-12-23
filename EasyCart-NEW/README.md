@@ -1,4 +1,4 @@
-# EasyCart — simple student version
+# EasyCart 
 
 Same five-page demo store, same six products and images, with shorter code and small comments connecting HTML, CSS, and JavaScript.
 
