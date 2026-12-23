@@ -1,0 +1,25 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Bag | EasyCart</title>
+  <link rel="stylesheet" href="style.css" /><script type="text/javascript" src="js/validation.js" defer="defer"></script>
+  <script type="text/javascript" src="js/api.js" defer="defer"></script>
+  <script type="text/javascript" src="js/app.js" defer="defer"></script>
+</head>
+<body id="page-cart">
+  <div id="site-header"></div>
+  <div class="main container">
+    <div class="section page-intro"><span class="kicker">ALMOST YOURS</span><h1>Your shopping bag<span class="accent">.</span></h1><p id="cart-note">All your good finds in one place.</p></div>
+    <!-- JS: showCart() toggles the empty message or #cart-layout. -->
+    <div class="section empty hidden" id="empty-cart"><h2>Your bag is feeling a little empty ♡</h2><p>Let's find something you'll love.</p><a class="btn" href="products.html">Explore products ↗</a></div>
+    <div class="section two-columns hidden" id="cart-layout">
+      <!-- JS: #cart-items contains products and +/-/remove controls. -->
+      <div><div id="cart-items"></div><a class="text-link" href="products.html">← Continue shopping</a></div>
+      <div class="aside summary"><h2>Order summary</h2><div id="cart-summary"></div><a href="checkout.html" class="btn wide">Continue to checkout ↗</a><small>No real payment is collected.</small></div>
+    </div>
+  </div>
+  <div id="site-footer"></div>
+</body>
+</html>

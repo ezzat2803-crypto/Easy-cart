@@ -1,0 +1,36 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout | EasyCart</title>
+  <link rel="stylesheet" href="style.css" /><script type="text/javascript" src="js/validation.js" defer="defer"></script>
+  <script type="text/javascript" src="js/api.js" defer="defer"></script>
+  <script type="text/javascript" src="js/app.js" defer="defer"></script>
+</head>
+<body id="page-checkout">
+  <div id="site-header"></div>
+  <div class="main container">
+    <div class="section page-intro"><span class="kicker">JUST ONE MORE STEP</span><h1>Checkout<span class="accent">.</span></h1><p>Check the details before you finish.</p></div>
+    <div class="two-columns" id="checkout-layout">
+      <!-- js/validation.js checks the inputs; finishOrder() sends them to api/order.php. -->
+      <form id="checkout-form" action="api/order.php" method="post">
+        <div class="section panel"><h2>01 &nbsp; Contact details</h2><div class="form-grid">
+          <label>Full name<input name="fullName" maxlength="80" /></label>
+          <label>Email<input name="email" type="text" /></label>
+          <label>Phone<input name="phone" type="text" /></label>
+          <label>City<select name="city"><option value="">Choose a city</option></select></label>
+          <label class="full">Street address<input name="address" maxlength="150" /></label>
+          <label class="full">Delivery notes (optional)<textarea name="notes" rows="3" cols="40"></textarea></label>
+        </div></div>
+        <div class="section panel"><h2>02 &nbsp; Payment method</h2><p>✓ Cash on delivery (demo)</p><small>This is a class project. Orders are saved for the demo only.</small></div>
+      </form>
+      <!-- JS: showCheckout() creates the items and totals. -->
+      <div class="aside summary"><h2>Your order</h2><div id="checkout-items"></div><div id="checkout-summary"></div><button class="btn wide" type="button" id="place-order">Place demo order ↗</button><small>No real payment or delivery is arranged.</small><a class="text-link" href="cart.html">← Edit your bag</a></div>
+    </div>
+    <!-- JS: displayed after successful demo checkout. -->
+    <div class="section confirmation hidden" id="confirmation"><h2>✓ Looking good!</h2><p id="confirmation-text"></p><a class="btn" href="products.html">Keep exploring ↗</a></div>
+  </div>
+  <div id="site-footer"></div>
+</body>
+</html>
